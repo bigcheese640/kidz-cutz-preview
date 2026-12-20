@@ -15,7 +15,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3
 
 .top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1rem;padding-bottom:1rem}
 .brand{font-size:1.9rem;font-weight:800;color:var(--ink);text-decoration:none}
-.btn{display:inline-block;font-weight:700;text-decoration:none;border-radius:999px;padding:.75rem 1.4rem;border:3px solid var(--ink);text-align:center}
+.btn{display:inline-block;font-weight:700;text-decoration:none;border-radius:10px;padding:.75rem 1.4rem;border:3px solid var(--ink);text-align:center}
 .btn-main{background:var(--red);color:#fff;border-color:var(--red)}
 .btn-main:hover{background:var(--ink);border-color:var(--ink)}
 .btn-line{background:transparent;color:var(--ink)}
@@ -28,29 +28,24 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3
 .kicker{font-weight:700;color:var(--teal);margin-bottom:.5rem}
 .lead{font-size:1.2rem;max-width:34rem;margin-top:1rem}
 .rating{font-size:.95rem;margin:0}
-.hero-art svg{width:100%;height:auto;display:block}
 
 .visit{background:var(--teal);color:#fff;padding:3rem 0}
 .visit-grid{display:grid;gap:1.75rem}
 .visit-grid>*{min-width:0}
 .visit-intro p{max-width:26rem}
 .things{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
-.thing{background:rgba(255,255,255,.12);border-left:8px solid var(--sun);padding:1rem 1.2rem;border-radius:0 14px 14px 0}
-.thing.big{background:var(--sun);color:var(--ink);border-left-color:var(--red);font-size:1.15rem}
+.thing{background:rgba(255,255,255,.12);border-top:4px solid var(--sun);padding:1rem 1.2rem;border-radius:0 0 8px 8px}
 .label{display:block;font-size:1.4rem;font-weight:700;margin-bottom:.15rem}
 
-.first,.adults{padding-top:3rem}
+.first{padding-top:3rem;padding-bottom:2rem}
 .first-body p{max-width:38rem}
-.adults{padding-bottom:3rem}
-.adults h2{font-size:clamp(1.4rem,4.5vw,1.9rem)}
-.adults p{margin:0}
 
 .hours-band{background:var(--ink);color:var(--cream);padding:3rem 0}
 .hours-grid{display:grid;gap:1.5rem}
 .hours-grid>*{min-width:0}
 .note{max-width:24rem}
 .hours{border-collapse:collapse;width:100%;max-width:30rem;font-size:1.1rem}
-.hours th,.hours td{text-align:left;padding:.55rem 0;border-bottom:2px dashed rgba(253,241,210,.35)}
+.hours th,.hours td{text-align:left;padding:.55rem 0;border-bottom:1px solid rgba(253,241,210,.35)}
 .hours td{text-align:right;font-weight:700}
 .hours .closed{font-weight:400;opacity:.85}
 
@@ -61,8 +56,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3
 
 .reviews{padding-bottom:3rem}
 .quotes{display:grid;gap:1.25rem;margin-top:1.5rem}
-.quote{margin:0;background:var(--paper);border:3px solid var(--ink);border-radius:18px;padding:1.2rem 1.3rem;min-width:0}
-.quote:nth-child(even){background:var(--sun)}
+.quote{margin:0;background:var(--paper);border:3px solid var(--ink);border-radius:10px;padding:1.2rem 1.3rem;min-width:0}
 .quote blockquote{margin:0}
 .quote blockquote p{margin:0 0 .8rem}
 .quote figcaption{font-weight:700}
@@ -70,7 +64,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3
 .find{display:grid;gap:1.5rem;padding-bottom:3rem}
 .find>*{min-width:0}
 address{font-style:normal;font-size:1.15rem;margin-bottom:1rem}
-.map{width:100%;height:320px;border:3px solid var(--ink);border-radius:18px;background:var(--paper)}
+.map{width:100%;height:320px;border:3px solid var(--ink);border-radius:10px;background:var(--paper)}
 
 footer{background:var(--ink);color:var(--cream);padding:1.5rem 0;font-size:.95rem}
 footer p{margin:0}
@@ -81,13 +75,10 @@ footer a{color:var(--sun)}
   body{padding-bottom:0}
   .callbar{display:none}
   .btn-small{display:inline-block}
-  .hero{grid-template-columns:1.1fr .9fr;align-items:center;padding-top:2rem;padding-bottom:4rem}
-  .visit-grid{grid-template-columns:1fr 1.4fr;gap:3rem}
-  .things{grid-template-columns:1fr 1fr}
-  .thing.big{grid-column:1/-1}
+  .hero{padding-top:2rem;padding-bottom:4rem}
+  .things{grid-template-columns:repeat(3,1fr)}
   .hours-grid{grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
   .quotes{grid-template-columns:1fr 1fr;align-items:stretch}
-  .q4{transform:rotate(-1deg)}
   .find{grid-template-columns:1fr 1.4fr;align-items:center;gap:3rem}
   .map{height:360px}
 }
