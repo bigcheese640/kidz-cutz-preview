@@ -78,3 +78,4 @@ footer a{color:var(--sun)}
   .find{grid-template-columns:1fr 1.4fr;align-items:center;gap:3rem}
   .map{height:360px}
 }
+.open-days{font-weight:700;margin-top:-.25rem}
