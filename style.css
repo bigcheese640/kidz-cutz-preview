@@ -22,6 +22,8 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3
 .btn-line:hover{background:var(--ink);color:var(--cream)}
 .btn-small{display:none;background:var(--ink);color:var(--cream);padding:.5rem 1.1rem}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0}
+@media (max-width:759.98px){.btns .btn{flex:1 1 100%}}
+.salon-text p{font-size:1.15rem;max-width:40rem}
 
 .hero{display:grid;gap:1.5rem;padding-top:1rem;padding-bottom:3rem}
 .hero>*{min-width:0}
@@ -33,12 +35,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3
 .visit-grid{display:grid;gap:1.75rem}
 .visit-grid>*{min-width:0}
 .visit-intro p{max-width:26rem}
-.things{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
-.thing{background:rgba(255,255,255,.12);border-top:4px solid var(--sun);padding:1rem 1.2rem;border-radius:0 0 8px 8px}
-.label{display:block;font-size:1.4rem;font-weight:700;margin-bottom:.15rem}
 
-.first{padding-top:3rem;padding-bottom:2rem}
-.first-body p{max-width:38rem}
 
 .hours-band{background:var(--ink);color:var(--cream);padding:3rem 0}
 .hours-grid{display:grid;gap:1.5rem}
@@ -76,7 +73,6 @@ footer a{color:var(--sun)}
   .callbar{display:none}
   .btn-small{display:inline-block}
   .hero{padding-top:2rem;padding-bottom:4rem}
-  .things{grid-template-columns:repeat(3,1fr)}
   .hours-grid{grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
   .quotes{grid-template-columns:1fr 1fr;align-items:stretch}
   .find{grid-template-columns:1fr 1.4fr;align-items:center;gap:3rem}
